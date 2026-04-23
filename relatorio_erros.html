@@ -1,0 +1,55 @@
+
+<html>
+<head>
+    <title>Relatório de Qualidade de Dados</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        h1 { color: #333; }
+        h2 { color: #555; }
+        .box { margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+
+<h1>Relatório de Auditoria de Dados</h1>
+
+<div class="box">
+<h2>Resumo Executivo</h2>
+<p>Total de linhas: 413</p>
+<p>Oportunidades únicas: 261</p>
+<p>Duplicações identificadas: 152 (~37% da base)</p>
+<p>Valores únicos de Lead_Source: 26</p>
+</div>
+
+<div class="box">
+<h2>1. Duplicação por granularidade de produto</h2>
+<p>A base está em nível de produto, fazendo com que uma mesma oportunidade apareça em múltiplas linhas.</p>
+<p>Impacto: distorce contagem de oportunidades e análises financeiras.</p>
+<p>Ação: consolidação por Opportunity_ID.</p>
+</div>
+
+<div class="box">
+<h2>2. Inconsistência em Stage</h2>
+<p>Registros fora da lista canônica: 12</p>
+<p>Impacto: inconsistência na análise de pipeline por estágio.</p>
+<p>Ação: padronização conforme lista oficial.</p>
+</div>
+
+<div class="box">
+<h2>3. Tipos fora do escopo</h2>
+<p>Registros removidos: 108</p>
+</div>
+
+<div class="box">
+<h2>4. Inconsistência em Lead_Source</h2>
+<p>Existem múltiplas variações de escrita (maiúsculas/minúsculas e valores deprecated).</p>
+<p>Ação: normalização e categorização.</p>
+</div>
+
+<div class="box">
+<h2>Conclusão</h2>
+<p>A base apresentava problemas estruturais e de padronização que impactariam diretamente análises de receita e pipeline. Após a limpeza, os dados tornam-se consistentes e confiáveis.</p>
+</div>
+
+</body>
+</html>

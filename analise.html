@@ -1,0 +1,194 @@
+
+<html>
+<head>
+    <title>Análise de Dados</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        img { width: 600px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+<h1>Análise de Pipeline Comercial</h1>
+
+<h2>1. Receita mensal</h2>
+<img src="graficos/receita_mensal.png">
+<p>A receita apresenta variação ao longo dos meses, com concentração em períodos específicos, indicando possível dependência de poucos fechamentos relevantes.</p>
+
+<h2>2. Participação por Lead Source</h2>
+<img src="graficos/lead_source.png">
+<p>Algumas fontes concentram maior participação na receita, indicando canais com maior eficiência na geração de oportunidades qualificadas.</p>
+
+<h2>3. Top 10 oportunidades abertas</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Opportunity_ID</th>
+      <th>Account_Name</th>
+      <th>Opportunity_Name</th>
+      <th>Type</th>
+      <th>Stage</th>
+      <th>Lead_Source_Category</th>
+      <th>Lead_Office</th>
+      <th>Created_Date</th>
+      <th>Close_Date</th>
+      <th>Amount_Corrigido</th>
+      <th>Close_Month</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>OPP-10097</td>
+      <td>Fern Agriculture</td>
+      <td>Fern Agriculture - DDM - Media - Managed Media (AOR) - 04/2026</td>
+      <td>Project - Not Competitive</td>
+      <td>Registration</td>
+      <td>Inbound</td>
+      <td>Votorantim, BR</td>
+      <td>2026-01-16</td>
+      <td>2026-04-13</td>
+      <td>1410000</td>
+      <td>2026-04</td>
+    </tr>
+    <tr>
+      <td>OPP-10095</td>
+      <td>Larkspur Foods</td>
+      <td>Larkspur Foods - DDM - Media - Managed Media (AOR) - 07/2026</td>
+      <td>Project - Competitive</td>
+      <td>Pitching</td>
+      <td>Referral</td>
+      <td>Sao Carlos, BR</td>
+      <td>2026-01-15</td>
+      <td>2026-07-06</td>
+      <td>1200000</td>
+      <td>2026-07</td>
+    </tr>
+    <tr>
+      <td>OPP-10139</td>
+      <td>Quinoa Foods</td>
+      <td>Quinoa Foods - DDM - Media - Managed Media (AOR) - 04/2026</td>
+      <td>Project - Competitive</td>
+      <td>Registration</td>
+      <td>Referral</td>
+      <td>Sao Paulo, BR</td>
+      <td>2026-02-18</td>
+      <td>2026-04-24</td>
+      <td>1184791</td>
+      <td>2026-04</td>
+    </tr>
+    <tr>
+      <td>OPP-10147</td>
+      <td>Dogwood Pharma</td>
+      <td>Dogwood Pharma - DDM - Data - Services &amp; Tech - Services (Analytics &amp; Support) - 05/2026</td>
+      <td>Project - Competitive</td>
+      <td>Negotiation</td>
+      <td>Outbound</td>
+      <td>Sao Carlos, BR</td>
+      <td>2026-02-23</td>
+      <td>2026-05-04</td>
+      <td>1000704</td>
+      <td>2026-05</td>
+    </tr>
+    <tr>
+      <td>OPP-10146</td>
+      <td>Company 115</td>
+      <td>Company 115 - DDM - Media - Managed Media (AOR) - 05/2026</td>
+      <td>Project - Not Competitive</td>
+      <td>Opportunity Identified</td>
+      <td>Referral</td>
+      <td>Sao Carlos, BR</td>
+      <td>2026-02-23</td>
+      <td>2026-05-18</td>
+      <td>935328</td>
+      <td>2026-05</td>
+    </tr>
+    <tr>
+      <td>OPP-10207</td>
+      <td>Xanadu Media</td>
+      <td>Xanadu Media - DDM - Commerce - Content - 06/2026</td>
+      <td>Change Order/Upsell</td>
+      <td>Pitched</td>
+      <td>Outbound</td>
+      <td>Votorantim, BR</td>
+      <td>2026-03-30</td>
+      <td>2026-06-30</td>
+      <td>838800</td>
+      <td>2026-06</td>
+    </tr>
+    <tr>
+      <td>OPP-10132</td>
+      <td>Aurora Retail</td>
+      <td>Aurora Retail - Content - Social - AOR - 05/2026</td>
+      <td>Change Order/Upsell</td>
+      <td>Pitched</td>
+      <td>Customer Success</td>
+      <td>Votorantim, BR</td>
+      <td>2026-02-12</td>
+      <td>2026-05-31</td>
+      <td>800000</td>
+      <td>2026-05</td>
+    </tr>
+    <tr>
+      <td>OPP-10155</td>
+      <td>Nova Studios</td>
+      <td>Nova Studios - DDM - Media - Managed Media (AOR) - 05/2026</td>
+      <td>Change Order/Upsell</td>
+      <td>Negotiation</td>
+      <td>Customer Success</td>
+      <td>Sao Carlos, BR</td>
+      <td>2026-03-02</td>
+      <td>2026-05-31</td>
+      <td>720000</td>
+      <td>2026-05</td>
+    </tr>
+    <tr>
+      <td>OPP-10030</td>
+      <td>Ramson Gaming</td>
+      <td>Ramson Gaming - Content - Platform - Performance, SEO, CRM &amp; Loyalty - 06/2026</td>
+      <td>Project - Not Competitive</td>
+      <td>Pitched</td>
+      <td>Referral</td>
+      <td>Sao Carlos, BR</td>
+      <td>2025-10-27</td>
+      <td>2026-06-01</td>
+      <td>645420</td>
+      <td>2026-06</td>
+    </tr>
+    <tr>
+      <td>OPP-10192</td>
+      <td>Ume Insurance</td>
+      <td>Ume Insurance - DDM - Media - Managed Media (AOR) - 05/2026</td>
+      <td>Project - Competitive</td>
+      <td>Pitching</td>
+      <td>Inbound</td>
+      <td>Sao Carlos, BR</td>
+      <td>2026-03-20</td>
+      <td>2026-05-31</td>
+      <td>567936</td>
+      <td>2026-05</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>4. Win Rate por Lead Source</h2>
+<img src="graficos/win_rate.png">
+<p>A taxa de conversão varia significativamente entre as fontes, sugerindo diferença relevante na qualidade dos leads gerados.</p>
+
+<h2>5. Ticket médio por tipo</h2>
+<img src="graficos/ticket_medio.png">
+<p>O tipo Change Order/Upsell apresenta ticket médio superior, indicando maior potencial de monetização na base de clientes existente.</p>
+
+<h2>6. Pipeline por estágio</h2>
+<img src="graficos/pipeline.png">
+<p>O pipeline está concentrado em determinados estágios, indicando possíveis gargalos no avanço das oportunidades e riscos no fechamento.</p>
+
+<h2>7. Principais insights</h2>
+<ul>
+<li>Top clientes representam grande parte da receita, indicando concentração relevante</li>
+<li>Diferença relevante de performance entre canais</li>
+<li>Pipeline com possíveis gargalos operacionais</li>
+<li>Upsell com maior potencial de crescimento</li>
+</ul>
+
+</body>
+</html>
